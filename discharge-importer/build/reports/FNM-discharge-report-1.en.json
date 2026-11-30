@@ -1,0 +1,898 @@
+{
+    "_version": 1,
+    "_uuid": "af88b259-8439-4450-b26f-63c31159277c",
+    "_createdAt": "2023-05-25T09:07:00.575Z",
+    "_updatedAt": "2023-06-08T06:43:59.991Z",
+    "_formId": "ResQPlus Alpha 1.0",
+    "_formData": {
+        "admission_arrival_mode": "ems",
+        "admission_ems_prenotification": true,
+        "admission_first_contact_place": "outpatient_clinic",
+        "admission_admission_timestamp": "2021-02-09T13:50:00+01:00",
+        "admission_hospitalized_in": "icu",
+        "admission_admission_department": "neurology",
+        "admission_medical_examination_glucose": 5.55,
+        "admission_medical_examination_cholesterol": 2.85,
+        "admission_medical_examination_systolic_pressure": 155,
+        "admission_medical_examination_diastolic_pressure": 99,
+        "admission_medical_examination_nihss": 3,
+        "admission_medical_examination_inr_mode": "lab",
+        "diagnosis_imaging_old_infarcts_any_infarct": false,
+        "diagnosis_imaging_old_infarcts_cortical": false,
+        "diagnosis_imaging_old_infarcts_subcortical": false,
+        "diagnosis_imaging_old_infarcts_brainstem": false,
+        "diagnosis_imaging_occlusion_any_occlusion": false,
+        "diagnosis_imaging_occlusion_pca_p2_right": true,
+        "diagnosis_imaging_perfusion_perfusion_deficit": "",
+        "diagnosis_imaging_type": "cta",
+        "diagnosis_imaging_timestamp": "2021-02-02T13:47:00+01:00",
+        "diagnosis_stroke_type": "is",
+        "treatment_thrombolysis_thrombolysis_treatment": true,
+        "treatment_thrombolysis_drug": "alteplase",
+        "treatment_thrombolysis_antidote_given": false,
+        "treatment_thrombolysis_drug_dose": 80,
+        "treatment_thrombolysis_bolus_timestamp": "2021-02-09T14:02:00+01:00",
+        "treatment_ischemic_stroke_mt_complications": {},
+        "treatment_intracerebral_hemorrhage_treatment": {},
+        "treatment_subarachnoid_hemorrhage_treatment": {},
+        "treatment_cerebral_venous_thrombosis_treatment": {},
+        "treatment_stroke_mimics": {},
+        "treatment_transient_ischemic_stroke": {},
+        "post_acute_care_atrial_fibrillation_or_flutter": "no_AF",
+        "post_acute_care_stroke_etiology_any_stroke_etiology": true,
+        "post_acute_care_stroke_etiology_la_atherosclerosis": false,
+        "post_acute_care_stroke_etiology_cardioembolism": true,
+        "post_acute_care_stroke_etiology_cryptogenic_stroke": false,
+        "post_acute_care_stroke_etiology_lacunar": false,
+        "post_acute_care_stroke_etiology_other": false,
+        "post_acute_care_vte_uhf": false,
+        "post_acute_care_vte_lmwh": false,
+        "post_acute_care_vte_ipc": false,
+        "post_acute_care_vte_gcs": false,
+        "post_acute_care_vte_warfarin": false,
+        "post_acute_care_vte_vfp": false,
+        "post_acute_care_vte_xa_inhibitor": false,
+        "post_acute_care_vte_other": false,
+        "post_acute_care_post_stroke_complications_any_post_stroke_complication": false,
+        "post_acute_care_post_stroke_complications_pneumonia": false,
+        "post_acute_care_post_stroke_complications_dvt": false,
+        "post_acute_care_post_stroke_complications_pulmonary_embolism": false,
+        "post_acute_care_post_stroke_complications_urinary_infection": false,
+        "post_acute_care_post_stroke_complications_pressure_sores": false,
+        "post_acute_care_post_stroke_complications_drip_site_sepsis": false,
+        "post_acute_care_post_stroke_complications_recurrence_or_extension": false,
+        "post_acute_care_post_stroke_complications_other": false,
+        "post_acute_care_hyperglycemia_hyperglycemia_diagnosed": false,
+        "post_acute_care_swallow": {},
+        "post_acute_care_rehabilitation": {},
+        "post_acute_care_carotid_arteries_carotid_arteries_imaging": true,
+        "post_acute_care_carotid_arteries_carotid_stenosis": "no",
+        "post_acute_care_post_recanalization_imaging_imaging_type": "mr",
+        "post_acute_care_post_recanalization_imaging_brain_infarct": true,
+        "post_acute_care_post_recanalization_imaging_no_bleeding": false,
+        "post_acute_care_post_recanalization_imaging_remote": false,
+        "post_acute_care_post_recanalization_imaging_bleeding_hi_1": false,
+        "post_acute_care_post_recanalization_imaging_bleeding_hi_2": false,
+        "post_acute_care_post_recanalization_imaging_bleeding_ph_1": false,
+        "post_acute_care_post_recanalization_imaging_bleeding_ph_2": false,
+        "post_acute_care_fever_fever_diagnosed": null,
+        "discharge_destination_discharge_destination": "home",
+        "discharge_any_treatment_prescribed": true,
+        "discharge_medication_antidiabetics": false,
+        "discharge_medication_antihypertensives": false,
+        "discharge_medication_antiplatelets": false,
+        "discharge_medication_antiplatelet_substances_asa": false,
+        "discharge_medication_antiplatelet_substances_cilostazol": false,
+        "discharge_medication_antiplatelet_substances_clopidogrel": false,
+        "discharge_medication_antiplatelet_substances_ticagrelor": false,
+        "discharge_medication_antiplatelet_substances_ticlopidine": false,
+        "discharge_medication_antiplatelet_substances_prasugrel": false,
+        "discharge_medication_antiplatelet_substances_dipyridamole": false,
+        "discharge_medication_anticoagulants": true,
+        "discharge_medication_anticoagulant_substances_warfarin": false,
+        "discharge_medication_anticoagulant_substances_heparin": false,
+        "discharge_medication_anticoagulant_substances_dabigatran": true,
+        "discharge_medication_anticoagulant_substances_rivaroxaban": false,
+        "discharge_medication_anticoagulant_substances_apixaban": false,
+        "discharge_medication_anticoagulant_substances_edoxaban": false,
+        "discharge_medication_anticoagulant_recommended": false,
+        "discharge_medication_statin": true,
+        "discharge_medication_other": false,
+        "discharge_mrs_score": 0,
+        "discharge_nihss": 0,
+        "discharge_stroke_management_appointment": "recommended",
+        "discharge_smoking_cessation_recommended": "not_smoker",
+        "post_discharge_3_month_follow_up": {},
+        "anamnesis_age": 50,
+        "anamnesis_sex": "male",
+        "anamnesis_risk_factors": true,
+        "anamnesis_risk_factors_hypertension": true,
+        "anamnesis_risk_factors_diabetes": false,
+        "anamnesis_risk_factors_hyperlypidemia": false,
+        "anamnesis_risk_factors_active_smoker": false,
+        "anamnesis_risk_factors_ischemic_stroke": false,
+        "anamnesis_risk_factors_hermorrhage_stroke": false,
+        "anamnesis_risk_factors_atrial_fibrillation": false,
+        "anamnesis_risk_factors_coronary_artery": false,
+        "anamnesis_risk_factors_heart_failure": false,
+        "anamnesis_risk_factors_hiv": false,
+        "anamnesis_risk_factors_covid_positive": false,
+        "anamnesis_medication_any_medication": true,
+        "anamnesis_medication_antidiabetics": false,
+        "anamnesis_medication_antihypertensives": true,
+        "anamnesis_medication_antiplatelets": false,
+        "anamnesis_medication_antiplatelet_substances_asa": false,
+        "anamnesis_medication_antiplatelet_substances_cilostazol": false,
+        "anamnesis_medication_antiplatelet_substances_clopidogrel": false,
+        "anamnesis_medication_antiplatelet_substances_ticagrelor": false,
+        "anamnesis_medication_antiplatelet_substances_ticlopidine": false,
+        "anamnesis_medication_antiplatelet_substances_prasugrel": false,
+        "anamnesis_medication_antiplatelet_substances_dipyridamole": false,
+        "anamnesis_medication_anticoagulants": false,
+        "anamnesis_medication_anticoagulant_substances_warfarin": false,
+        "anamnesis_medication_anticoagulant_substances_heparin": false,
+        "anamnesis_medication_anticoagulant_substances_dabigatran": false,
+        "anamnesis_medication_anticoagulant_substances_rivaroxaban": false,
+        "anamnesis_medication_anticoagulant_substances_apixaban": false,
+        "anamnesis_medication_anticoagulant_substances_edoxaban": false,
+        "anamnesis_medication_hormonal_contraception": false,
+        "anamnesis_medication_statin": false,
+        "anamnesis_medication_prestroke_mrs": 0,
+        "onset_wakeup_stroke": false,
+        "onset_inhospital_stroke": false,
+        "onset_onset_timestamp": "2021-02-09T13:00:00+01:00"
+    },
+    "_reportDelta": {
+        "ops": [
+            {
+                "insert": "Dear Doctor,\nwe are sending you a report on a patient hospitalized at our clinic from to\n\nHISTORY:\nFH: father +74 years ischemic stroke, mother alive - followed by neurology for hand tremor\nSH: excavator operator, "
+            },
+            {
+                "insert": "currently cuts trees",
+                "attributes": {
+                    "highlighted@anamnesis.prestroke_mrs": true
+                }
+            },
+            {
+                "insert": " along the railway, lives with family\nHabits: "
+            },
+            {
+                "insert": "non-smoker,",
+                "attributes": {
+                    "highlighted@discharge.smoking_cessation_recommended": true
+                }
+            },
+            {
+                "insert": " alcohol (in recent months 2-3 shots daily, occasionally 1-2 beers daily)\nAllergies: none\nEH: loss of smell 9-10/2020, subsequently confirmed positivity in all family members, patient was negative\nPMH: "
+            },
+            {
+                "insert": "arterial hypertension",
+                "attributes": {
+                    "highlighted@anamnesis.risk_factors.hypertension": true
+                }
+            },
+            {
+                "insert": " on medication, otherwise not treated for anything, surgery 0\nMeds: "
+            },
+            {
+                "insert": "Triplixam",
+                "attributes": {
+                    "highlighted@anamnesis.medication.antihypertensives": true
+                }
+            },
+            {
+                "insert": " 10/2.5/5 1-0-0\n\n"
+            },
+            {
+                "insert": "Brought in",
+                "attributes": {
+                    "highlighted@anamnesis.sex": true,
+                    "highlighted@admission.arrival_mode": true,
+                    "highlighted@admission.ems_prenotification": true
+                }
+            },
+            {
+                "insert": " by EMS",
+                "attributes": {
+                    "highlighted@admission.arrival_mode": true,
+                    "highlighted@admission.ems_prenotification": true
+                }
+            },
+            {
+                "insert": " as a pre-notified",
+                "attributes": {
+                    "highlighted@admission.ems_prenotification": true
+                }
+            },
+            {
+                "insert": " stroke on 9.2.2021 for symptoms that started today at approx. 13:00: "
+            },
+            {
+                "insert": "while talking to a colleague, at rest while sitting, onset of mild rotational vertigo",
+                "attributes": {
+                    "highlighted@onset.wakeup_stroke": true,
+                    "highlighted@onset.inhospital_stroke": true
+                }
+            },
+            {
+                "insert": " and simultaneously diplopia with vertical image disparity, accentuated when looking to the right. No significant nausea, did not vomit, but feels unsteady when walking. Denies other complaints incl. sensorimotor deficit in the limbs, dysphagia, pain, dyspnea, palpitations. "
+            },
+            {
+                "insert": "CT angiography without acute pathology,",
+                "attributes": {
+                    "highlighted@diagnosis.imaging.occlusion.any_occlusion": true
+                }
+            },
+            {
+                "insert": " in the absence of contraindications 80mg Actilyse administered, "
+            },
+            {
+                "insert": "admitted to the neuro-ICU.",
+                "attributes": {
+                    "highlighted@admission.hospitalized_in": true,
+                    "highlighted@admission.admission_department": true
+                }
+            },
+            {
+                "insert": "\n\n"
+            },
+            {
+                "insert": "Time of symptom onset: 13:00",
+                "attributes": {
+                    "highlighted@onset.onset_timestamp": true
+                }
+            },
+            {
+                "insert": "\n If unknown, time last seen well: 12:59\n Time of arrival at first hospital other than FN Motol: NA\n "
+            },
+            {
+                "insert": "Time of arrival at FN Motol: 13:50",
+                "attributes": {
+                    "highlighted@admission.admission_timestamp": true
+                }
+            },
+            {
+                "insert": "\n CT time – first axial slice: 14:02\n "
+            },
+            {
+                "insert": "IVT start time: 14:02",
+                "attributes": {
+                    "highlighted@treatment.thrombolysis.bolus_timestamp": true
+                }
+            },
+            {
+                "insert": "\n Groin puncture time: NA\n Recanalization time: NA\n Reason for DNT delay over 20 minutes: NA\n\n\nSTATUS ON ADMISSION:\nInternal examination on admission:\n Height: 180cm     Weight: 103kg   HR: 95/min "
+            },
+            {
+                "insert": "   BP: 155/99mmhg",
+                "attributes": {
+                    "highlighted@admission.medical_examination.systolic_pressure": true,
+                    "highlighted@admission.medical_examination.diastolic_pressure": true
+                }
+            },
+            {
+                "insert": "  RR: "
+            },
+            {
+                "insert": "eupnoeic temp: afebrile Pain",
+                "attributes": {
+                    "highlighted@post_acute_care.fever.fever_diagnosed": true
+                }
+            },
+            {
+                "insert": " - scale: 0/10 VAS\n\n hydration normal, nutrition normal, no jaundice or cyanosis, throat calm, tongue not coated, breathing clear, vesicular, no added breath sounds, heart action regular, 2 distinct heart sounds, no audible murmur, abdomen level, soft, non-tender, palpable, peristalsis normal, lower limbs without edema, without varices, without signs of VTE, peripheral pulses palpable, extremities warm.\n\nObjective neurological findings on admission: conscious, "
+            },
+            {
+                "insert": "oriented,",
+                "attributes": {
+                    "highlighted@anamnesis.sex": true
+                }
+            },
+            {
+                "insert": " cooperative, psychomotor tempo adequate, no aphasia or dysarthria. CN: visual fields grossly normal, palpebral fissures sym., pupils isocoric, light reaction +/+ direct and consensual, eyes primarily in divergence, left eye deviated upward, left eye does not fully adduct, upward movement accentuated on adduction, no nystagmus, diplopia with vertical image disparity maximal to the right and down, sensation grossly normal, CN VII innervation normal at rest and on facial expression, soft palate normal, tongue protrudes midline. Neck: no meningism UL: tone adequate, strength grossly sym., reflexes C5-8 brisker on the right, sensation grossly normal, Mingazzini instability and drift up to 10cm/30s, Dufour + right, FR + right, coordination paretic on the right, accurate on the left trunk: no sensory level LL: tone adequate, strength grossly sym., reflexes L2-S2, brisker on the right, pseudoclonus on the right, sensation grossly normal, Mingazzini without drift, Babinski + right, coordination paretic on the right, accurate on the left, Lasègue negative, meningeal signs: negative, stance and gait: stance unstable, broad-based, able to take only a few broad-based steps with support sensation: tactile sensation grossly intact. Summary: oculomotor disorder (susp. CN IV palsy left), mild central right-sided hemiparesis, paleocerebellar syndrome cannot be excluded, "
+            },
+            {
+                "insert": "NIHSS 3b",
+                "attributes": {
+                    "highlighted@admission.medical_examination.nihss": true
+                }
+            },
+            {
+                "insert": "\n\n INVESTIGATIONS AND PROCEDURES PERFORMED:\nCBC 09.02.2021-13:57:   WBC: 7.0 x10^9/l RBC: 5.46 x10^12/l HGB: 163 g/l HCT: 0.458 l/l MCV: 83.9 fl MCH: 29.9 pg MCHC: 355.9 g/l RDW: 12.3 % PLT: 263 x10^9/l MPV: 10.8 fl PCT: 0.280 % PDW-SD: 13.1 fl NRBC-A: 0.0 % NRBC#-A: 0.000 x10^9/l P-LCR: 31.3 % 10.02.2021-05:42:   WBC: 5.6 x10^9/l RBC: 4.99 x10^12/l HGB: 148 g/l HCT: 0.427 l/l MCV: 85.6 fl MCH: 29.7 pg MCHC: 346.6 g/l RDW: 12.3 % PLT: 226 x10^9/l MPV: 11.0 fl PCT: 0.250 % PDW-SD: 13.3 fl NRBC-A: 0.0 % NRBC#-A: 0.000 x10^9/l LYMPH: 0.348 -- MONO: 0.101 -- NEU: 0.527 -- Eo: 0.018 -- BA: 0.004 -- IG: 0.002 -- LY#: 1.960 x10^9/l MO#: 0.570 x10^9/l NEU#: 2.980 x10^9/l EO#: 0.100 x10^9/l BA#: 0.020 x10^9/l IG#: 0.010 x10^9/l P-LCR: 33.3 % 11.02.2021-07:09:   WBC: 6.8 x10^9/l RBC: 5.13 x10^12/l HGB: 151 g/l HCT: 0.437 l/l MCV: 85.2 fl MCH: 29.4 pg MCHC: 345.5 g/l RDW: 12.4 % PLT: 214 x10^9/l MPV:    11.2 fl PCT: 0.240 % PDW-SD: 13.3 fl NRBC-A: 0.0 % NRBC#-A: 0.000 x10^9/l P-LCR: 34.3 %\n"
+            },
+            {
+                "insert": "COAG 09.02.2021-13:57:   APTT: 31.90 s APTTN: 25.90 s APTT-R:    1.23 -- PT: 17.00 s PTN: 12.20 s PT-INR: 1.39 -- PT-R:    1.39 -- D-Di: 172 µg/l",
+                "attributes": {
+                    "highlighted@admission.medical_examination.inr_mode": true
+                }
+            },
+            {
+                "insert": " 09.02.2021-17:45:   APTT: 31.50 s APTTN: 25.90 s APTT-R:    1.22 -- PT: 16.70 s PTN: 12.20 s PT-INR: 1.36 -- PT-R:    1.37 -- TT-R: 1.09  Fbg: 1.97 g/l AT: 100 % D-Di:    759 µg/l 10.02.2021-05:41:   APTT: 30.90 s APTTN: 25.90 s APTT-R: 1.19 -- PT: 17.50 s PTN: 12.20 s PT-INR: 1.43 -- PT-R:    1.43 -- TT-R: 1.08  Fbg: 2.03 g/l AT: 92 % D-Di: 213 µg/l\n 11.02.2021-07:09:   APTT: 40.30 s APTTN: 25.90 s APTT-R:   1.56 -- PT: 16.90 s PTN: 12.20 s PT-INR: 1.38 -- PT-R:    1.39 -- TT-R:   2.54  Fbg: 2.04 g/l AT: 93 % D-Di: 94 µg/l\nCOAG: FVIII: pending  PC: pending  PS free: pending  APC R: pending\nImmuno 11.02.2021-00:00:   S-IgG: 10.20 g/l S-IgA: 2.52 g/l S-IgM:   0.34 g/l S-C3: 0.90 g/l S-C4: 0.14 g/l\nBIOCHEM 09.02.2021-13:57:   ALT:   0.84 ukat/l GGT: 0.46 ukat/l  BIL-TOTAL: 14.4 umol/l CREA: 80 umol/l eGFR(CKD): 1.65 ml/s/1.73 m2 TP: 73.9 g/l CRP-HS: <0.5 mg/l Separation S: 1x\nBIOCHEM 10.02.2021-05:41:   Na: 145 mmol/l K: 4.8 mmol/l Cl: 106 mmol/l Ca-Total: 2.32 mmol/l P: 1.40 mmol/l OSM: indication not permitted mmol/kg ALP: 0.80 ukat/l AST: 0.56 ukat/l ALT: 0.67 ukat/l GGT: 0.31 ukat/l BIL-TOTAL: 14.2 umol/l UA: 373 umol/l UREA: 4.5 mmol/l CREA: 81 umol/l eGFR(CKD): 1.62 ml/s/1.73 m2   hs TnI: <2.0 ng/l AMI cut-off: M: 342; F: 156 AD hs TnI: cannot be calculated ng/l RD hs TnI: cannot be calculated % Myoglob: 56.3 ug/l   ALB: 44.3 g/l TP:   62.1 g/l CRP-HS: <0.5 mg/l  10.02.2021-05:41: "
+            },
+            {
+                "insert": "  P-GLUC: 5.8 mmol/l Separation",
+                "attributes": {
+                    "highlighted@post_acute_care.hyperglycemia.hyperglycemia_diagnosed": true
+                }
+            },
+            {
+                "insert": " S: 1x  10.02.2021-05:42:    11.02.2021-07:05:   Na: 145 mmol/l K: 4.5 mmol/l Cl: 108 mmol/l AST: 0.50 ukat/l ALT: 0.66 ukat/l GGT: 0.39 ukat/l UREA: 5.0 mmol/l CREA: 75 umol/l eGFR(CKD): 1.69 ml/s/1.73 m2 CRP-HS: <0.5 mg/l\n\nMetabolic screening: HbA1c: 37.00 mmol/mol eAG: 6.2 mmol/l TRIGL: 0.80 mmol/l CHOL: 4.1 mmol/l HDL-CHOL: 0.91 mmol/l non-HDL CH: 3.19 "
+            },
+            {
+                "insert": "mmol/l LDL-CHOL: 2.85 mmol/l",
+                "attributes": {
+                    "highlighted@admission.medical_examination.cholesterol": true
+                }
+            },
+            {
+                "insert": " TSH: 2.864 mIU/l FT4: 15.62 pmol/l NT-proBNP2: 54.9 ng/l\nBIOCHEM 10.02.2021-08:22:   SPEC.GRAVITY: 1.022 kg/l pH: 5.5  LEUKOCYTES: -  NITRITES: -  PROTEIN: -  GLUCOSE: -  KETONES: -  UROBILINOGEN: negative  BILIRUBIN: -  COLOUR: yellow  TURBIDITY: clear  BLOOD: -  Erythrocytes: 0 particles/ul Leukocytes: 0 particles/ul Squamous ep.: 0 particles/ul Mucus: numerous particles/ul\n\nPOCT 09.02.2021-13:52: pH: 7.400  HbO2 sat.:   69.2 % Hb: 154.0 g/l Hct: 47 % Na: 140 mmol/l K:    3.6 mmol/l Cl: 107 "
+            },
+            {
+                "insert": "mmol/l GLUC: 5.55 mmol/l FIO2:",
+                "attributes": {
+                    "highlighted@post_acute_care.hyperglycemia.hyperglycemia_diagnosed": true,
+                    "highlighted@admission.medical_examination.glucose": true
+                }
+            },
+            {
+                "insert": " 20.90 % UREA: 4.5 mmol/l TROPI ED: <0.010 ug/l AMI cut-off 0.039 CRP ED: < 5.0 mg/l\n\n"
+            },
+            {
+                "insert": "BRAIN CT + ",
+                "attributes": {
+                    "highlighted@diagnosis.imaging.imaging_type": true
+                }
+            },
+            {
+                "insert": "CAROTID CTA",
+                "attributes": {
+                    "highlighted@diagnosis.imaging.imaging_type": true,
+                    "highlighted@post_acute_care.carotid_arteries.carotid_arteries_imaging": true
+                }
+            },
+            {
+                "insert": " "
+            },
+            {
+                "insert": "02.02.2021-13:47:",
+                "attributes": {
+                    "highlighted@diagnosis.imaging.imaging_timestamp": true
+                }
+            },
+            {
+                "insert": "\nSusp. occlusion of the right PCA in the P3 segment. Subtle, most likely hypoplastic segment of the right ACA A1 segment within normal variation; the other main trunks of the cerebral arteries as well as the "
+            },
+            {
+                "insert": "carotid and vertebral arteries in the neck are patent, without signs of significant stenosis.",
+                "attributes": {
+                    "highlighted@post_acute_care.carotid_arteries.carotid_stenosis": true
+                }
+            },
+            {
+                "insert": " Left vertebral artery dominance (right approx. 2-3mm wide, left 5mm). Wedge-shaped hypodense lesion in the right occipital lobe. No other focal density changes in the brain infra- or supratentorially. The ventricular system and subarachnoid spaces are of adequate width. Midline structures without shift. Calcifications in the pineal gland and choroid plexuses. Paranasal sinuses, orbits and internal auditory canals normal. Skeleton intact.\nConclusion: established "
+            },
+            {
+                "insert": "(sub)acute ischemia",
+                "attributes": {
+                    "highlighted@diagnosis.stroke_type": true
+                }
+            },
+            {
+                "insert": " in the right PCA territory.\n"
+            },
+            {
+                "insert": "Brain MRI",
+                "attributes": {
+                    "highlighted@post_acute_care.post_recanalization_imaging.imaging_type": true
+                }
+            },
+            {
+                "insert": " 03.02.2021-09:20: Ischemic lesion in the right occipital lobe measuring 44x43x25mm /APxLLxCC/ with mild mass effect, with restriction on DWI and corresponding ADC signal; hemosiderin deposits measuring 20x20mm are visible in the centre of the lesion.\nOtherwise normal brain MRI, adequate ventricular system, no midline shift, no other focal changes. Normal findings in the orbits, paranasal sinuses and sella. Normal findings in the petrous bones.\nC: subacute ischemic lesion in the right posterior cerebral artery territory with signs of petechial hemorrhage and hemosiderin deposit in the centre of the lesion.\nDoppler US of lower limb veins 05.02.2021-09:09: From groins to ankles the deep veins have a normal course and lumen, are fully compressible, with flow responding well to the Valsalva and augmentation manoeuvres.\nThe great saphenous vein is competent bilaterally. Superficial veins gracile.\nC.: Well-patent venous system of the lower limbs, without signs of thrombosis or significant valvular insufficiency.\n\nTTE 03.02.2021-13:24\nCardiac chambers not dilated, mild concentric LV hypertrophy, good LV systolic function, impaired relaxation, LV EF normal, no significant regional wall motion abnormality. Good RV systolic function. Valves without significant functional defect. No echocardiographic signs of significant pulmonary hypertension. Pericardium without separation\n\nTEE: 08.02.2021-10:46\nTEE: massive interatrial shunt of contrast immediately after application; due to poor tolerance, a shower of contrast into the LA through the PFO channel already before the end of the VM, channel also suggested natively; LA appendage free, aorta without prominent plaques\nsuitable for catheter occlusion [contact details]\n\nTCD: Res. In the carotid bifurcation mild atherosclerosis without hemodynamically significant stenoses, no other abnormalities.\nTranscranially normal findings - right PCA can be detected distally, most likely recanalization of the artery.\nBUBBLE TEST: High-grade shunt already spontaneously, after VM\n\nHOSPITAL COURSE: "
+            },
+            {
+                "insert": "49-year-old",
+                "attributes": {
+                    "highlighted@anamnesis.age": true
+                }
+            },
+            {
+                "insert": " "
+            },
+            {
+                "insert": "male patient",
+                "attributes": {
+                    "highlighted@anamnesis.sex": true
+                }
+            },
+            {
+                "insert": " without internal comorbidities admitted on 9.2.2021 for diplopia with sudden onset on the day of admission, associated with vertigo and nausea. On admission, oculomotor disorder most likely CN IV palsy left, mild central right-sided hemiparesis, susp. paleocerebellar syndrome. CT without signs of hemorrhage or demarcated ischemia, CT angiography "
+            },
+            {
+                "insert": "without stenoses or occlusions.",
+                "attributes": {
+                    "highlighted@diagnosis.imaging.occlusion.any_occlusion": true
+                }
+            },
+            {
+                "insert": " Labs: spontaneous INR 1.4, otherwise unremarkable. In the absence of contraindications "
+            },
+            {
+                "insert": "administered at +121 min ",
+                "attributes": {
+                    "highlighted@treatment.thrombolysis.thrombolysis_treatment": true
+                }
+            },
+            {
+                "insert": "80mg",
+                "attributes": {
+                    "highlighted@treatment.thrombolysis.thrombolysis_treatment": true,
+                    "highlighted@treatment.thrombolysis.drug_dose": true
+                }
+            },
+            {
+                "insert": " ",
+                "attributes": {
+                    "highlighted@treatment.thrombolysis.thrombolysis_treatment": true
+                }
+            },
+            {
+                "insert": "Actilyse,",
+                "attributes": {
+                    "highlighted@treatment.thrombolysis.thrombolysis_treatment": true,
+                    "highlighted@treatment.thrombolysis.drug": true
+                }
+            },
+            {
+                "insert": " DNT 11 min.\nFully recovered by the afternoon. Remained symptom-free through the next day. "
+            },
+            {
+                "insert": "Brain ",
+                "attributes": {
+                    "highlighted@post_acute_care.post_recanalization_imaging.imaging_type": true
+                }
+            },
+            {
+                "insert": "MRI showed",
+                "attributes": {
+                    "highlighted@post_acute_care.post_recanalization_imaging.imaging_type": true,
+                    "highlighted@post_acute_care.post_recanalization_imaging.brain_infarct": true
+                }
+            },
+            {
+                "insert": " acute ischemia",
+                "attributes": {
+                    "highlighted@post_acute_care.post_recanalization_imaging.brain_infarct": true
+                }
+            },
+            {
+                "insert": " in the territory of a left perforating branch of the P1 segment of the posterior cerebral artery. TCD showed a native low-grade right-to-left intracardiac shunt, medium to high grade with the Valsalva manoeuvre. "
+            },
+            {
+                "insert": "Dabigatran added to medication for presumed cardioembolic etiology.",
+                "attributes": {
+                    "highlighted@discharge.medication.anticoagulant_substances.dabigatran": true
+                }
+            },
+            {
+                "insert": " "
+            },
+            {
+                "insert": "Labs unremarkable.",
+                "attributes": {
+                    "highlighted@post_acute_care.hyperglycemia.hyperglycemia_diagnosed": true
+                }
+            },
+            {
+                "insert": " "
+            },
+            {
+                "insert": "No arrhythmia detected.",
+                "attributes": {
+                    "highlighted@post_acute_care.atrial_fibrillation_or_flutter": true
+                }
+            },
+            {
+                "insert": " Genetic testing for thrombophilic mutations and immunology sent - results not available at the time of discharge. "
+            },
+            {
+                "insert": "Given the good clinical condition, further care planned as outpatient.",
+                "attributes": {
+                    "highlighted@discharge.destination.discharge_destination": true
+                }
+            },
+            {
+                "insert": " At discharge cardiopulmonarily and neurologically stable.\n\nCONDITION AT DISCHARGE: minimal paresis of the right upper limb (positive Dufour), otherwise no focal signs, no visual disturbance\n\n\nCONCLUSION:\nDiagnoses:\nI638 "
+            },
+            {
+                "insert": "Acute ischemic stroke",
+                "attributes": {
+                    "highlighted@diagnosis.stroke_type": true
+                }
+            },
+            {
+                "insert": " in the VB territory, "
+            },
+            {
+                "insert": "etiology susp. cardioembolic",
+                "attributes": {
+                    "highlighted@post_acute_care.stroke_etiology.cardioembolism": true
+                }
+            },
+            {
+                "insert": " with PFO. Admission NIHSS 3, "
+            },
+            {
+                "insert": "anticoagulation with dabigatran started",
+                "attributes": {
+                    "highlighted@discharge.medication.anticoagulant_substances.dabigatran": true
+                }
+            },
+            {
+                "insert": "\n"
+            },
+            {
+                "insert": " s/p IVT",
+                "attributes": {
+                    "highlighted@treatment.thrombolysis.thrombolysis_treatment": true
+                }
+            },
+            {
+                "insert": " at T 121+ min (80mg rt-PA), "
+            },
+            {
+                "insert": "NIHSS at discharge 0,",
+                "attributes": {
+                    "highlighted@discharge.nihss": true
+                }
+            },
+            {
+                "insert": " "
+            },
+            {
+                "insert": "mRS 0",
+                "attributes": {
+                    "highlighted@discharge.mrs_score": true
+                }
+            },
+            {
+                "insert": "\nQ211 Atrial septal defect per TCD\n\n\n\nRECOMMENDATIONS:\nNew medication\n"
+            },
+            {
+                "insert": "Pradaxa 150mg",
+                "attributes": {
+                    "highlighted@discharge.medication.anticoagulant_substances.dabigatran": true
+                }
+            },
+            {
+                "insert": " tab every 12 hours at 8 and 20 - prescription issued\n"
+            },
+            {
+                "insert": "Atorvastatin 80mg",
+                "attributes": {
+                    "highlighted@discharge.medication.c": true
+                }
+            },
+            {
+                "insert": " tab in the evening                      - prescription issued\n\n0/ rest regime without significant mental and physical strain for one week; the newly started medication increases the risk of bleeding - therefore avoid activities that increase the risk of injury, especially head injury\n1/ Via the GP, please check liver function tests and muscle enzymes 3-6 weeks after starting the statin.,\n2/ Regular BP checks at home or via the GP.\n3/ Patient booked for TEE examination, [appointment location, date and time], must be fasting\n4/ The patient will be contacted by phone to complete 3-week Holter ECG monitoring to detect any arrhythmia\n5/ "
+            },
+            {
+                "insert": "follow-up after TEE and Holter ECG (or in 3-6 months) after booking at the cerebrovascular clinic by phone Follow-up at the cerebrovascular clinic in 3 months",
+                "attributes": {
+                    "highlighted@discharge.stroke_management_appointment": true
+                }
+            },
+            {
+                "insert": " tel [phone numbers] call 10-11, please check extended coagulation, genetics of thrombophilic mutations and immunology\n\n"
+            },
+            {
+                "insert": "Further care and follow-up: GP and cerebrovascular clinic",
+                "attributes": {
+                    "highlighted@discharge.destination.discharge_destination": true
+                }
+            },
+            {
+                "insert": "\n\nSick leave not required.\n\nThe patient was informed about the diagnosis, prognosis, therapy /justification, use, side effects of drugs/ and follow-up visits.\n\n"
+            }
+        ]
+    },
+    "_reportText": "Dear Doctor,\nwe are sending you a report on a patient hospitalized at our clinic from to\n\nHISTORY:\nFH: father +74 years ischemic stroke, mother alive - followed by neurology for hand tremor\nSH: excavator operator, currently cuts trees along the railway, lives with family\nHabits: non-smoker, alcohol (in recent months 2-3 shots daily, occasionally 1-2 beers daily)\nAllergies: none\nEH: loss of smell 9-10/2020, subsequently confirmed positivity in all family members, patient was negative\nPMH: arterial hypertension on medication, otherwise not treated for anything, surgery 0\nMeds: Triplixam 10/2.5/5 1-0-0\n\nBrought in by EMS as a pre-notified stroke on 9.2.2021 for symptoms that started today at approx. 13:00: while talking to a colleague, at rest while sitting, onset of mild rotational vertigo and simultaneously diplopia with vertical image disparity, accentuated when looking to the right. No significant nausea, did not vomit, but feels unsteady when walking. Denies other complaints incl. sensorimotor deficit in the limbs, dysphagia, pain, dyspnea, palpitations. CT angiography without acute pathology, in the absence of contraindications 80mg Actilyse administered, admitted to the neuro-ICU.\n\nTime of symptom onset: 13:00\n If unknown, time last seen well: 12:59\n Time of arrival at first hospital other than FN Motol: NA\n Time of arrival at FN Motol: 13:50\n CT time – first axial slice: 14:02\n IVT start time: 14:02\n Groin puncture time: NA\n Recanalization time: NA\n Reason for DNT delay over 20 minutes: NA\n\n\nSTATUS ON ADMISSION:\nInternal examination on admission:\n Height: 180cm     Weight: 103kg   HR: 95/min    BP: 155/99mmhg  RR: eupnoeic temp: afebrile Pain - scale: 0/10 VAS\n\n hydration normal, nutrition normal, no jaundice or cyanosis, throat calm, tongue not coated, breathing clear, vesicular, no added breath sounds, heart action regular, 2 distinct heart sounds, no audible murmur, abdomen level, soft, non-tender, palpable, peristalsis normal, lower limbs without edema, without varices, without signs of VTE, peripheral pulses palpable, extremities warm.\n\nObjective neurological findings on admission: conscious, oriented, cooperative, psychomotor tempo adequate, no aphasia or dysarthria. CN: visual fields grossly normal, palpebral fissures sym., pupils isocoric, light reaction +/+ direct and consensual, eyes primarily in divergence, left eye deviated upward, left eye does not fully adduct, upward movement accentuated on adduction, no nystagmus, diplopia with vertical image disparity maximal to the right and down, sensation grossly normal, CN VII innervation normal at rest and on facial expression, soft palate normal, tongue protrudes midline. Neck: no meningism UL: tone adequate, strength grossly sym., reflexes C5-8 brisker on the right, sensation grossly normal, Mingazzini instability and drift up to 10cm/30s, Dufour + right, FR + right, coordination paretic on the right, accurate on the left trunk: no sensory level LL: tone adequate, strength grossly sym., reflexes L2-S2, brisker on the right, pseudoclonus on the right, sensation grossly normal, Mingazzini without drift, Babinski + right, coordination paretic on the right, accurate on the left, Lasègue negative, meningeal signs: negative, stance and gait: stance unstable, broad-based, able to take only a few broad-based steps with support sensation: tactile sensation grossly intact. Summary: oculomotor disorder (susp. CN IV palsy left), mild central right-sided hemiparesis, paleocerebellar syndrome cannot be excluded, NIHSS 3b\n\n INVESTIGATIONS AND PROCEDURES PERFORMED:\nCBC 09.02.2021-13:57:   WBC: 7.0 x10^9/l RBC: 5.46 x10^12/l HGB: 163 g/l HCT: 0.458 l/l MCV: 83.9 fl MCH: 29.9 pg MCHC: 355.9 g/l RDW: 12.3 % PLT: 263 x10^9/l MPV: 10.8 fl PCT: 0.280 % PDW-SD: 13.1 fl NRBC-A: 0.0 % NRBC#-A: 0.000 x10^9/l P-LCR: 31.3 % 10.02.2021-05:42:   WBC: 5.6 x10^9/l RBC: 4.99 x10^12/l HGB: 148 g/l HCT: 0.427 l/l MCV: 85.6 fl MCH: 29.7 pg MCHC: 346.6 g/l RDW: 12.3 % PLT: 226 x10^9/l MPV: 11.0 fl PCT: 0.250 % PDW-SD: 13.3 fl NRBC-A: 0.0 % NRBC#-A: 0.000 x10^9/l LYMPH: 0.348 -- MONO: 0.101 -- NEU: 0.527 -- Eo: 0.018 -- BA: 0.004 -- IG: 0.002 -- LY#: 1.960 x10^9/l MO#: 0.570 x10^9/l NEU#: 2.980 x10^9/l EO#: 0.100 x10^9/l BA#: 0.020 x10^9/l IG#: 0.010 x10^9/l P-LCR: 33.3 % 11.02.2021-07:09:   WBC: 6.8 x10^9/l RBC: 5.13 x10^12/l HGB: 151 g/l HCT: 0.437 l/l MCV: 85.2 fl MCH: 29.4 pg MCHC: 345.5 g/l RDW: 12.4 % PLT: 214 x10^9/l MPV:    11.2 fl PCT: 0.240 % PDW-SD: 13.3 fl NRBC-A: 0.0 % NRBC#-A: 0.000 x10^9/l P-LCR: 34.3 %\nCOAG 09.02.2021-13:57:   APTT: 31.90 s APTTN: 25.90 s APTT-R:    1.23 -- PT: 17.00 s PTN: 12.20 s PT-INR: 1.39 -- PT-R:    1.39 -- D-Di: 172 µg/l 09.02.2021-17:45:   APTT: 31.50 s APTTN: 25.90 s APTT-R:    1.22 -- PT: 16.70 s PTN: 12.20 s PT-INR: 1.36 -- PT-R:    1.37 -- TT-R: 1.09  Fbg: 1.97 g/l AT: 100 % D-Di:    759 µg/l 10.02.2021-05:41:   APTT: 30.90 s APTTN: 25.90 s APTT-R: 1.19 -- PT: 17.50 s PTN: 12.20 s PT-INR: 1.43 -- PT-R:    1.43 -- TT-R: 1.08  Fbg: 2.03 g/l AT: 92 % D-Di: 213 µg/l\n 11.02.2021-07:09:   APTT: 40.30 s APTTN: 25.90 s APTT-R:   1.56 -- PT: 16.90 s PTN: 12.20 s PT-INR: 1.38 -- PT-R:    1.39 -- TT-R:   2.54  Fbg: 2.04 g/l AT: 93 % D-Di: 94 µg/l\nCOAG: FVIII: pending  PC: pending  PS free: pending  APC R: pending\nImmuno 11.02.2021-00:00:   S-IgG: 10.20 g/l S-IgA: 2.52 g/l S-IgM:   0.34 g/l S-C3: 0.90 g/l S-C4: 0.14 g/l\nBIOCHEM 09.02.2021-13:57:   ALT:   0.84 ukat/l GGT: 0.46 ukat/l  BIL-TOTAL: 14.4 umol/l CREA: 80 umol/l eGFR(CKD): 1.65 ml/s/1.73 m2 TP: 73.9 g/l CRP-HS: <0.5 mg/l Separation S: 1x\nBIOCHEM 10.02.2021-05:41:   Na: 145 mmol/l K: 4.8 mmol/l Cl: 106 mmol/l Ca-Total: 2.32 mmol/l P: 1.40 mmol/l OSM: indication not permitted mmol/kg ALP: 0.80 ukat/l AST: 0.56 ukat/l ALT: 0.67 ukat/l GGT: 0.31 ukat/l BIL-TOTAL: 14.2 umol/l UA: 373 umol/l UREA: 4.5 mmol/l CREA: 81 umol/l eGFR(CKD): 1.62 ml/s/1.73 m2   hs TnI: <2.0 ng/l AMI cut-off: M: 342; F: 156 AD hs TnI: cannot be calculated ng/l RD hs TnI: cannot be calculated % Myoglob: 56.3 ug/l   ALB: 44.3 g/l TP:   62.1 g/l CRP-HS: <0.5 mg/l  10.02.2021-05:41:   P-GLUC: 5.8 mmol/l Separation S: 1x  10.02.2021-05:42:    11.02.2021-07:05:   Na: 145 mmol/l K: 4.5 mmol/l Cl: 108 mmol/l AST: 0.50 ukat/l ALT: 0.66 ukat/l GGT: 0.39 ukat/l UREA: 5.0 mmol/l CREA: 75 umol/l eGFR(CKD): 1.69 ml/s/1.73 m2 CRP-HS: <0.5 mg/l\n\nMetabolic screening: HbA1c: 37.00 mmol/mol eAG: 6.2 mmol/l TRIGL: 0.80 mmol/l CHOL: 4.1 mmol/l HDL-CHOL: 0.91 mmol/l non-HDL CH: 3.19 mmol/l LDL-CHOL: 2.85 mmol/l TSH: 2.864 mIU/l FT4: 15.62 pmol/l NT-proBNP2: 54.9 ng/l\nBIOCHEM 10.02.2021-08:22:   SPEC.GRAVITY: 1.022 kg/l pH: 5.5  LEUKOCYTES: -  NITRITES: -  PROTEIN: -  GLUCOSE: -  KETONES: -  UROBILINOGEN: negative  BILIRUBIN: -  COLOUR: yellow  TURBIDITY: clear  BLOOD: -  Erythrocytes: 0 particles/ul Leukocytes: 0 particles/ul Squamous ep.: 0 particles/ul Mucus: numerous particles/ul\n\nPOCT 09.02.2021-13:52: pH: 7.400  HbO2 sat.:   69.2 % Hb: 154.0 g/l Hct: 47 % Na: 140 mmol/l K:    3.6 mmol/l Cl: 107 mmol/l GLUC: 5.55 mmol/l FIO2: 20.90 % UREA: 4.5 mmol/l TROPI ED: <0.010 ug/l AMI cut-off 0.039 CRP ED: < 5.0 mg/l\n\nBRAIN CT + CAROTID CTA 02.02.2021-13:47:\nSusp. occlusion of the right PCA in the P3 segment. Subtle, most likely hypoplastic segment of the right ACA A1 segment within normal variation; the other main trunks of the cerebral arteries as well as the carotid and vertebral arteries in the neck are patent, without signs of significant stenosis. Left vertebral artery dominance (right approx. 2-3mm wide, left 5mm). Wedge-shaped hypodense lesion in the right occipital lobe. No other focal density changes in the brain infra- or supratentorially. The ventricular system and subarachnoid spaces are of adequate width. Midline structures without shift. Calcifications in the pineal gland and choroid plexuses. Paranasal sinuses, orbits and internal auditory canals normal. Skeleton intact.\nConclusion: established (sub)acute ischemia in the right PCA territory.\nBrain MRI 03.02.2021-09:20: Ischemic lesion in the right occipital lobe measuring 44x43x25mm /APxLLxCC/ with mild mass effect, with restriction on DWI and corresponding ADC signal; hemosiderin deposits measuring 20x20mm are visible in the centre of the lesion.\nOtherwise normal brain MRI, adequate ventricular system, no midline shift, no other focal changes. Normal findings in the orbits, paranasal sinuses and sella. Normal findings in the petrous bones.\nC: subacute ischemic lesion in the right posterior cerebral artery territory with signs of petechial hemorrhage and hemosiderin deposit in the centre of the lesion.\nDoppler US of lower limb veins 05.02.2021-09:09: From groins to ankles the deep veins have a normal course and lumen, are fully compressible, with flow responding well to the Valsalva and augmentation manoeuvres.\nThe great saphenous vein is competent bilaterally. Superficial veins gracile.\nC.: Well-patent venous system of the lower limbs, without signs of thrombosis or significant valvular insufficiency.\n\nTTE 03.02.2021-13:24\nCardiac chambers not dilated, mild concentric LV hypertrophy, good LV systolic function, impaired relaxation, LV EF normal, no significant regional wall motion abnormality. Good RV systolic function. Valves without significant functional defect. No echocardiographic signs of significant pulmonary hypertension. Pericardium without separation\n\nTEE: 08.02.2021-10:46\nTEE: massive interatrial shunt of contrast immediately after application; due to poor tolerance, a shower of contrast into the LA through the PFO channel already before the end of the VM, channel also suggested natively; LA appendage free, aorta without prominent plaques\nsuitable for catheter occlusion [contact details]\n\nTCD: Res. In the carotid bifurcation mild atherosclerosis without hemodynamically significant stenoses, no other abnormalities.\nTranscranially normal findings - right PCA can be detected distally, most likely recanalization of the artery.\nBUBBLE TEST: High-grade shunt already spontaneously, after VM\n\nHOSPITAL COURSE: 49-year-old male patient without internal comorbidities admitted on 9.2.2021 for diplopia with sudden onset on the day of admission, associated with vertigo and nausea. On admission, oculomotor disorder most likely CN IV palsy left, mild central right-sided hemiparesis, susp. paleocerebellar syndrome. CT without signs of hemorrhage or demarcated ischemia, CT angiography without stenoses or occlusions. Labs: spontaneous INR 1.4, otherwise unremarkable. In the absence of contraindications administered at +121 min 80mg Actilyse, DNT 11 min.\nFully recovered by the afternoon. Remained symptom-free through the next day. Brain MRI showed acute ischemia in the territory of a left perforating branch of the P1 segment of the posterior cerebral artery. TCD showed a native low-grade right-to-left intracardiac shunt, medium to high grade with the Valsalva manoeuvre. Dabigatran added to medication for presumed cardioembolic etiology. Labs unremarkable. No arrhythmia detected. Genetic testing for thrombophilic mutations and immunology sent - results not available at the time of discharge. Given the good clinical condition, further care planned as outpatient. At discharge cardiopulmonarily and neurologically stable.\n\nCONDITION AT DISCHARGE: minimal paresis of the right upper limb (positive Dufour), otherwise no focal signs, no visual disturbance\n\n\nCONCLUSION:\nDiagnoses:\nI638 Acute ischemic stroke in the VB territory, etiology susp. cardioembolic with PFO. Admission NIHSS 3, anticoagulation with dabigatran started\n s/p IVT at T 121+ min (80mg rt-PA), NIHSS at discharge 0, mRS 0\nQ211 Atrial septal defect per TCD\n\n\n\nRECOMMENDATIONS:\nNew medication\nPradaxa 150mg tab every 12 hours at 8 and 20 - prescription issued\nAtorvastatin 80mg tab in the evening                      - prescription issued\n\n0/ rest regime without significant mental and physical strain for one week; the newly started medication increases the risk of bleeding - therefore avoid activities that increase the risk of injury, especially head injury\n1/ Via the GP, please check liver function tests and muscle enzymes 3-6 weeks after starting the statin.,\n2/ Regular BP checks at home or via the GP.\n3/ Patient booked for TEE examination, [appointment location, date and time], must be fasting\n4/ The patient will be contacted by phone to complete 3-week Holter ECG monitoring to detect any arrhythmia\n5/ follow-up after TEE and Holter ECG (or in 3-6 months) after booking at the cerebrovascular clinic by phone Follow-up at the cerebrovascular clinic in 3 months tel [phone numbers] call 10-11, please check extended coagulation, genetics of thrombophilic mutations and immunology\n\nFurther care and follow-up: GP and cerebrovascular clinic\n\nSick leave not required.\n\nThe patient was informed about the diagnosis, prognosis, therapy /justification, use, side effects of drugs/ and follow-up visits.\n\n",
+    "_highlights": {
+        "anamnesis.prestroke_mrs": [
+            {
+                "index": 214,
+                "length": 20
+            }
+        ],
+        "discharge.smoking_cessation_recommended": [
+            {
+                "index": 280,
+                "length": 11
+            }
+        ],
+        "anamnesis.risk_factors.hypertension": [
+            {
+                "index": 493,
+                "length": 21
+            }
+        ],
+        "anamnesis.medication.antihypertensives": [
+            {
+                "index": 582,
+                "length": 9
+            }
+        ],
+        "anamnesis.sex": [
+            {
+                "index": 608,
+                "length": 10
+            },
+            {
+                "index": 2140,
+                "length": 9
+            },
+            {
+                "index": 10043,
+                "length": 12
+            }
+        ],
+        "admission.arrival_mode": [
+            {
+                "index": 608,
+                "length": 17
+            }
+        ],
+        "admission.ems_prenotification": [
+            {
+                "index": 608,
+                "length": 35
+            }
+        ],
+        "onset.wakeup_stroke": [
+            {
+                "index": 713,
+                "length": 85
+            }
+        ],
+        "onset.inhospital_stroke": [
+            {
+                "index": 713,
+                "length": 85
+            }
+        ],
+        "diagnosis.imaging.occlusion.any_occlusion": [
+            {
+                "index": 1073,
+                "length": 39
+            },
+            {
+                "index": 10404,
+                "length": 31
+            }
+        ],
+        "admission.hospitalized_in": [
+            {
+                "index": 1177,
+                "length": 26
+            }
+        ],
+        "admission.admission_department": [
+            {
+                "index": 1177,
+                "length": 26
+            }
+        ],
+        "onset.onset_timestamp": [
+            {
+                "index": 1205,
+                "length": 28
+            }
+        ],
+        "admission.admission_timestamp": [
+            {
+                "index": 1334,
+                "length": 34
+            }
+        ],
+        "treatment.thrombolysis.bolus_timestamp": [
+            {
+                "index": 1406,
+                "length": 21
+            }
+        ],
+        "admission.medical_examination.systolic_pressure": [
+            {
+                "index": 1624,
+                "length": 17
+            }
+        ],
+        "admission.medical_examination.diastolic_pressure": [
+            {
+                "index": 1624,
+                "length": 17
+            }
+        ],
+        "post_acute_care.fever.fever_diagnosed": [
+            {
+                "index": 1647,
+                "length": 28
+            }
+        ],
+        "admission.medical_examination.nihss": [
+            {
+                "index": 3525,
+                "length": 8
+            }
+        ],
+        "admission.medical_examination.inr_mode": [
+            {
+                "index": 4527,
+                "length": 145
+            }
+        ],
+        "post_acute_care.hyperglycemia.hyperglycemia_diagnosed": [
+            {
+                "index": 6081,
+                "length": 31
+            },
+            {
+                "index": 6998,
+                "length": 30
+            },
+            {
+                "index": 10965,
+                "length": 18
+            }
+        ],
+        "admission.medical_examination.cholesterol": [
+            {
+                "index": 6471,
+                "length": 28
+            }
+        ],
+        "admission.medical_examination.glucose": [
+            {
+                "index": 6998,
+                "length": 30
+            }
+        ],
+        "diagnosis.imaging.imaging_type": [
+            {
+                "index": 7114,
+                "length": 22
+            }
+        ],
+        "post_acute_care.carotid_arteries.carotid_arteries_imaging": [
+            {
+                "index": 7125,
+                "length": 11
+            }
+        ],
+        "diagnosis.imaging.imaging_timestamp": [
+            {
+                "index": 7137,
+                "length": 17
+            }
+        ],
+        "post_acute_care.carotid_arteries.carotid_stenosis": [
+            {
+                "index": 7362,
+                "length": 93
+            }
+        ],
+        "diagnosis.stroke_type": [
+            {
+                "index": 7922,
+                "length": 19
+            },
+            {
+                "index": 11413,
+                "length": 21
+            }
+        ],
+        "post_acute_care.post_recanalization_imaging.imaging_type": [
+            {
+                "index": 7970,
+                "length": 9
+            },
+            {
+                "index": 10653,
+                "length": 16
+            }
+        ],
+        "anamnesis.age": [
+            {
+                "index": 10031,
+                "length": 11
+            }
+        ],
+        "treatment.thrombolysis.thrombolysis_treatment": [
+            {
+                "index": 10523,
+                "length": 39
+            },
+            {
+                "index": 11554,
+                "length": 8
+            }
+        ],
+        "treatment.thrombolysis.drug_dose": [
+            {
+                "index": 10548,
+                "length": 4
+            }
+        ],
+        "treatment.thrombolysis.drug": [
+            {
+                "index": 10553,
+                "length": 9
+            }
+        ],
+        "post_acute_care.post_recanalization_imaging.brain_infarct": [
+            {
+                "index": 10659,
+                "length": 25
+            }
+        ],
+        "discharge.medication.anticoagulant_substances.dabigatran": [
+            {
+                "index": 10897,
+                "length": 67
+            },
+            {
+                "index": 11514,
+                "length": 39
+            },
+            {
+                "index": 11688,
+                "length": 13
+            }
+        ],
+        "post_acute_care.atrial_fibrillation_or_flutter": [
+            {
+                "index": 10984,
+                "length": 23
+            }
+        ],
+        "discharge.destination.discharge_destination": [
+            {
+                "index": 11122,
+                "length": 70
+            },
+            {
+                "index": 12691,
+                "length": 57
+            }
+        ],
+        "post_acute_care.stroke_etiology.cardioembolism": [
+            {
+                "index": 11456,
+                "length": 28
+            }
+        ],
+        "discharge.nihss": [
+            {
+                "index": 11591,
+                "length": 21
+            }
+        ],
+        "discharge.mrs_score": [
+            {
+                "index": 11613,
+                "length": 5
+            }
+        ],
+        "discharge.medication.c": [
+            {
+                "index": 11755,
+                "length": 17
+            }
+        ],
+        "discharge.stroke_management_appointment": [
+            {
+                "index": 12413,
+                "length": 158
+            }
+        ]
+    },
+    "patientId": "FNM-discharge-report-1.cs"
+}
