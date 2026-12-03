@@ -1,5 +1,6 @@
 import {mapper} from "./Mapper.js";
-import jsonData1 from './reports/FNM-discharge-report-1.en.json' with {type: 'json'};
+import jsonDataEn from './reports/FNM-discharge-report-1.en.json' with {type: 'json'};
+import jsonDataCs from './reports/FNM-discharge-report-1.cs.json' with {type: 'json'};
 
 
 // Execute the function 10 minutes after page load
@@ -7,7 +8,8 @@ window.onload = function() {
     setTimeout(closeForm, 660000); // 660,000 milliseconds = 11 minutes
 }
 
-let jsonDataStorage = [jsonData1];
+// The Czech page (discharge-importer-form.cs.html) shows the original Czech letter
+let jsonDataStorage = [document.documentElement.lang === 'cs' ? jsonDataCs : jsonDataEn];
 
 interface formField {
     highLights: highLight[];

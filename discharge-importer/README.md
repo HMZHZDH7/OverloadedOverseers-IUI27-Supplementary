@@ -19,13 +19,12 @@ Each field has a counter button (for example **1/3**). Clicking it highlights th
 
 This copy was prepared for publication, and a few things differ from what participants used:
 
-- **Language.** Participants used a Czech interface and a Czech discharge letter. Both have been translated into English here.
-  - The original Czech letter is kept in `src/scripts/reports/FNM-discharge-report-1.cs.json`.
-  - The app loads the English translation, `FNM-discharge-report-1.en.json`.
+- **Language.** Participants used a Czech interface and a Czech discharge letter. Both have been translated into English, and the English version opens by default. The original Czech version is still included (see [Czech version](#czech-version)).
 - **Redaction.** Contact details in the letter that the original anonymisation had flagged have been replaced with placeholders such as `[phone numbers]`. This applies to both the Czech and the English letter.
 - **One letter only.** Only the letter used in the study is included. Code for loading further letters has been removed.
 - **Auto-scroll.** Clicking a field's counter button now scrolls the letter to the highlighted passage. In the study version, the letter did not scroll on its own.
 - **Launcher fixes.** `package.json` was added, and the launcher was fixed so the page and its files are served correctly.
+
 ## Requirements
 
 - **[Node.js](https://nodejs.org/) 18 or newer**, on Windows, macOS or Linux.
@@ -44,6 +43,10 @@ npm start
 `npm install` is only needed the first time. `npm start` starts a local web server on port 3001 and opens <http://localhost:3001/src/discharge-importer-form.html> in your default browser.
 
 To stop it, press **Ctrl+C** in the terminal.
+
+### Czech version
+
+The interface and letter participants actually saw are at <http://localhost:3001/src/discharge-importer-form.cs.html> while the server is running. Apart from the redaction and the changes listed above, this page is the study version. The English page is a text-for-text translation of it.
 
 ### What happens during a session
 
@@ -71,7 +74,8 @@ The form logic is written in TypeScript in `src/scripts/`, and `build/` holds th
 | Path | What it is |
 | --- | --- |
 | `launch.js` | Starts the web server and opens the browser (`npm start`) |
-| `src/discharge-importer-form.html` | The page: letter and registry form |
+| `src/discharge-importer-form.html` | The page: letter and registry form (English) |
+| `src/discharge-importer-form.cs.html` | The same page in Czech, as used in the study. It loads the Czech letter |
 | `src/css/` | Styling |
 | `src/logging.js` | Interaction logging and CSV export of the logs |
 | `src/scripts/discharge-importer-form.ts` | Form logic: confidence scores, highlights, auto-scroll, data export |
