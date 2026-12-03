@@ -1,6 +1,6 @@
 # Discharge Importer prototype
 
-This is the prototype of the RES-Q+ Discharge Importer used in the August 2023 user study in Czechia.
+This is the prototype of the RES-Q+ Discharge Importer used in the user study in Czechia. It is part of the supplementary material for the IUI'27 paper *Overloaded Overseers*.
 
 The screen has two halves:
 

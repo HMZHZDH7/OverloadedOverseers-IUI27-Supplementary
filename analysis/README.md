@@ -1,6 +1,8 @@
 # Analysis scripts
 
-These scripts were used to analyse the data from the Discharge Importer study. There are two kinds of input:
+These scripts were used to analyse the data from the Discharge Importer user study. They are part of the supplementary material for the IUI'27 paper *Overloaded Overseers*.
+
+There are two kinds of input:
 
 - **Gaze recordings:** screen coordinates over time, one recording per participant.
 - **Interaction data exported by the prototype:** event logs and form exports.

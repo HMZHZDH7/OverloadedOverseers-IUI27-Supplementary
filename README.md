@@ -1,6 +1,6 @@
-# Supplementary material
+# Overloaded Overseers: supplementary material
 
-This repository contains the supplementary material for our IUI 2027 paper: the Discharge Importer prototype used in the user study (August 2023, Czechia) and the scripts used to analyse the study data.
+This repository contains the supplementary material for the IUI'27 paper *Overloaded Overseers*: the Discharge Importer prototype used in the user study in Czechia, and the scripts used to analyse the study data.
 
 | Folder | Contents |
 | --- | --- |
